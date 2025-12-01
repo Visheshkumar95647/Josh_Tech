@@ -1,0 +1,139 @@
+
+
+.recommendation{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.recommend{
+    padding-top: 100px;
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    padding-bottom: 7px;
+}
+
+.para{
+    font-size: 15px;
+    font-weight: 400;
+    font-family: sans-serif;
+    width: 500px;
+    color: #767676;
+    display: flex;
+    padding-bottom: 30px;
+}
+
+
+.review-slider {
+    width: 1310px;
+    overflow: hidden;
+    padding: 20px 0;
+    position: relative;
+}
+
+
+.review-track {
+    display: flex;
+    gap: 30px;
+    width: max-content;                /* Very important: track grows automatically */
+    animation: scroll 25s linear infinite;
+}
+
+/* Review card styling */
+.review-card{
+    width: 340px;
+    padding: 15px;
+    margin: 10px;
+    height: 327.1px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-evenly;
+    padding-left:50px;
+    box-shadow: 5px 5px 15px #EFEFEF;
+}
+.review-card .desc{
+    width: 133.3px;
+    height: 44.6px;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+}
+.review-card .review{
+    font-family: sans-serif;
+    color: #767676;
+    font-size: 15px;
+    font-weight: 400;
+    width: 289.22px;
+    height: 89.63px;
+}
+.review-card .profile{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.review-card .profile .first_name{
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+.review-card .profile .second_name{
+    font-size: 15px;
+    color: #767676;
+    font-family: sans-serif;
+    font-weight: 400;
+}
+/* Continuous sliding animation */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);   /* Moves half of total width (duplicated set) */
+    }
+}
+
+/* Pause when user hovers (optional but good for reading) */
+.review-track:hover {
+    animation-play-state: paused;
+}
+
+
+@media (max-width : 1300px){
+    .review-slider{
+        width: 1000px;
+    } 
+}
+@media (max-width : 1050px){
+    .review-slider{
+        width: 800px;
+    } 
+}
+
+@media (max-width : 860px){
+    .review-slider{
+        width: 500px;
+    }
+}
+
+@media (max-width : 560px){
+    .review-slider{
+        width: 350px;
+    }
+    .para{
+        width: 310px;
+    }
+
+}
+@media (max-width : 415px){
+    .review-slider{
+        transform: scale(0.8);
+    }
+    .recommend{
+        font-size: 25px;
+    }
+    .para{
+        width: 290px;
+    }
+}

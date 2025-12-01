@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav_container_horizontal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+}
+.nav-links {
+  display: flex;
+  justify-content: flex-end;
+  height: 37px;
+  width: 604px;
+  gap: 40px;
+  font-family: sans-serif;
+  color: black;
+  align-items: center;
+  padding-right: 100px;
+}
+.logo {
+  padding-left: 100px;
+}
+.nav-links a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  width: 40px;
+  height: 17px;
+  font-size: 14px;
+  line-height: 100%;
+}
+.logo img {
+  width: 120px;
+  height: 60px;
+}
+
+.nav-link.active {
+  background: #ffb400;
+  color: rgb(0, 0, 0);
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 68px;
+  height: 37px;
+  border-radius: 10px;
+}
+
+/* Vertical Navbar */
+
+.nav_container_vertical {
+  display: none;
+  justify-content: space-between;
+  padding-right: 50px;
+}
+.vertical {
+  height: 100vh;
+  width: 200px;
+  box-shadow: 5px 5px 15px #EFEFEF;
+  background-color: white;
+
+}
+.menu{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+.menu img{
+    width: 30px;
+}
+.menu button{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.cross {
+  padding: 10px;
+}
+.cross img {
+  width: 30px;
+}
+.cross button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.nav-links_vertical {
+  display: flex;
+  flex-direction: column;
+  padding-top: 50px;
+  height: 450px;
+  justify-content: space-evenly;
+  padding-left: 50px;
+}
+.nav_container_vertical a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  width: 40px;
+  height: 17px;
+  font-size: 14px;
+  line-height: 100%;
+  font-family: sans-serif;
+}
+
+.nav_container_vertical .logo_vertical img{
+    width: 90px;
+    height: 45px;
+}
+.logo_vertical{
+    padding-top: 20px;
+}
+
+
+.vertical {
+  position: fixed;
+  left: -220px;             
+  top: 0;
+  transition: left 0.4s ease;
+  background-color: white;
+}
+
+
+.vertical.active {
+  left: 0;
+  z-index: 1;
+}
+
+
+
+/*  Responsiveness_CSS */
+
+@media (max-width: 1000px) {
+  .nav-links {
+    width: 400px;
+    padding-right: 50px;
+  }
+  .nav-links a {
+    font-weight: 500;
+    width: 20px;
+    height: 17px;
+    font-size: 13px;
+  }
+  .logo {
+    padding-left: 50px;
+  }
+  .logo img {
+    width: 90px;
+    height: 45px;
+  }
+}
+
+@media (max-width: 800px) {
+  .nav_container_horizontal {
+    display: none;
+  }
+  .nav_container_vertical{
+    display: flex;
+  }
+}

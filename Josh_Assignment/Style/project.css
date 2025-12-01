@@ -1,0 +1,131 @@
+.project_start {
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.project_heading {
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  padding-bottom: 7px;
+}
+.project_para {
+  font-size: 15px;
+  font-weight: 400;
+  font-family: sans-serif;
+  width: 500px;
+  color: #767676;
+  display: flex;
+  padding-bottom: 30px;
+}
+
+.projects_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  grid-template-rows: repeat(2, 1fr); /* 2 rows */
+  gap: 80px;
+}
+
+.project {
+  width: 385px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  box-shadow: 5px 5px 15px #efefef;
+  height: 432.45px;
+}
+.projects_container .project_img img {
+  width: 385px;
+  height: 256px;
+}
+.project_content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  height: 176.45px;
+  justify-content: space-evenly;
+  padding-left: 10px;
+  width: 385px;
+}
+.project_content .project_name {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: black;
+}
+.project_content .project_desc {
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #767676;
+}
+
+.project_content .project_stack .skill {
+  width: max-content;
+  height: 25.28px;
+  border-radius: 50px;
+  border: 1px solid #efefef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 14px;
+  padding-left: 14px;
+  font-size: 10px;
+  font-family: sans-serif;
+  font-weight: 400;
+  color: black;
+  background-color: #efefef;
+}
+.project_content .project_stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 1300px) {
+  .projects_container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 3 columns */
+    grid-template-rows: repeat(3, 1fr); /* 2 rows */
+    gap: 80px;
+  }
+}
+@media (max-width : 965px){
+    .projects_container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); /* 3 columns */
+    grid-template-rows: repeat(6, 1fr); /* 2 rows */
+    gap: 80px;
+  }
+}
+
+@media (max-width : 550px){
+    .project_para{
+        width: 290px;
+    }
+    .project{
+        width: 300px;
+        height: 350px;
+    }
+    .projects_container .project_img img{
+        width: 300px;
+        height: 210px;
+    }
+    .project_content{
+        width: 280px;
+        height: 140px;
+    }
+    .project_heading{
+      font-size: 25px;
+    }
+    .project_content .project_desc {
+      font-size: 10px;
+      width: 250px;
+    }
+    .project_content .project_stack .skill{
+      font-size: 8px;
+    }
+    .project_content .project_stack{
+      width:280px;
+    }
+}
